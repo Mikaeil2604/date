@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" >
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مبدل تاریخ</title>
+    <link rel="stylesheet" href="stile8.css">
+</head>
+<body>
+    <main>
+        <div class="container" >
+            <h1>مبدل تاریخ</h1>
+            <p>تبدیل تاریخ شمسی و میلادی</p>
+            <select  id="converttype">
+                <option value="tojalali">میلادی به شمسی</option>
+                <option value="togregorian">شمسی به میلادی</option>
+            </select>
+            <input type="date"  id="dateinput">
+            <input type="text" id="jalaliinput" placeholder="1405/02/22 مثلا" style="display: none;" >
+            <button id="convertbtn" >تبدیل تاریخ</button>
+            <h3 id="result" >نتیجه اینجا نمایش داده میشود</h3>
+        </div>
+    </main>
+    <footer></footer>
+    <script src="https://cdn.jsdelivr.net/npm/jalaali-js@1.2.8/dist/jalaali.js"></script>
+    <script src="script5.js"></script>
+</body>
+</html>
